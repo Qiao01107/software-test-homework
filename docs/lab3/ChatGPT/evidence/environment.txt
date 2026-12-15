@@ -1,0 +1,12 @@
+Java executable: /usr/bin/java
+javac executable: /usr/bin/javac
+Maven executable: None
+java -version:
+openjdk version "21.0.12.1" 2026-08-18
+OpenJDK Runtime Environment (build 21.0.12.1+1-1-deb13u1-Debian)
+OpenJDK 64-Bit Server VM (build 21.0.12.1+1-1-deb13u1-Debian, mixed mode, sharing)
+
+javac -version:
+javac 21.0.12.1
+
+JUnit execution status: NOT RUN in this container because Maven is unavailable and no JUnit runtime jar is cached.

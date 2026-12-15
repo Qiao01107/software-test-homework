@@ -1,0 +1,23 @@
+digraph Program1 {
+  graph [rankdir=TB, bgcolor="white", pad="0.2", nodesep="0.45", ranksep="0.55", label="程序1控制流图（两个顺序复合判定）", labelloc="t", fontsize=18, fontname="Microsoft YaHei"];
+  node [shape=box, style="rounded,filled", fillcolor="#F7FAFC", color="#315B83", fontname="Microsoft YaHei", fontsize=11, margin="0.16,0.10"];
+  edge [color="#315B83", fontname="Microsoft YaHei", fontsize=10, arrowsize=0.8];
+  start [shape=oval, label="开始", fillcolor="#E8F1FB"];
+  init [label="result = 0"];
+  d1 [shape=diamond, label="D1: x >= 3 && y == 0?", fillcolor="#FFF7E6"];
+  a1 [label="result = z + x"];
+  d2 [shape=diamond, label="D2: z <= 5 || x < z?", fillcolor="#FFF7E6"];
+  a2 [label="result = result + x"];
+  a3 [label="result = result + y"];
+  ret [label="return result"];
+  end [shape=oval, label="结束", fillcolor="#E8F1FB"];
+  start -> init -> d1;
+  d1 -> a1 [label="Y"];
+  d1 -> d2 [label="N"];
+  a1 -> d2;
+  d2 -> a2 [label="Y"];
+  d2 -> a3 [label="N"];
+  a2 -> ret;
+  a3 -> ret;
+  ret -> end;
+}

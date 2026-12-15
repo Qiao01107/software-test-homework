@@ -1,0 +1,29 @@
+digraph Program2 {
+  graph [rankdir=TB, bgcolor="white", pad="0.2", nodesep="0.42", ranksep="0.55", label="程序2控制流图（含循环回边和 break 出口）", labelloc="t", fontsize=18, fontname="Microsoft YaHei"];
+  node [shape=box, style="rounded,filled", fillcolor="#F7FAFC", color="#315B83", fontname="Microsoft YaHei", fontsize=11, margin="0.16,0.10"];
+  edge [color="#315B83", fontname="Microsoft YaHei", fontsize=10, arrowsize=0.8];
+  start [shape=oval, label="开始", fillcolor="#E8F1FB"];
+  init [label="p = 10"];
+  w [shape=diamond, label="while (k > 0)?", fillcolor="#FFF7E6"];
+  f [shape=diamond, label="flag == true?", fillcolor="#FFF7E6"];
+  assign [label="p = num - 10"];
+  brk [label="break（退出循环）", fillcolor="#FDECEC"];
+  mod [shape=diamond, label="num % 3 == 0?", fillcolor="#FFF7E6"];
+  mul [label="p = p * 2"];
+  plus [label="p = p + 5"];
+  dec [label="k--"];
+  ret [label="return p"];
+  end [shape=oval, label="结束", fillcolor="#E8F1FB"];
+  start -> init -> w;
+  w -> f [label="Y"];
+  w -> ret [label="N"];
+  f -> assign [label="Y"];
+  assign -> brk -> ret;
+  f -> mod [label="N"];
+  mod -> mul [label="Y"];
+  mod -> plus [label="N"];
+  mul -> dec;
+  plus -> dec;
+  dec -> w [label="循环回边", color="#C05A30", fontcolor="#C05A30", constraint=false, minlen=2];
+  ret -> end;
+}
