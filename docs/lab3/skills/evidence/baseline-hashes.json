@@ -1,0 +1,30 @@
+[
+  {
+    "path": "skills/software-testing-lab/SKILL.md",
+    "sha256": "78a6e93e0b564a6f39aa745324595b5ce227ab1ebed160aff0c769d0890b3222"
+  },
+  {
+    "path": "skills/software-testing-lab/references/report-template.md",
+    "sha256": "ac741af972aa1bab0753a47f6dbbcccb78ecc2fdb0e4b0cf8eb0776619e1be49"
+  },
+  {
+    "path": "skills/software-testing-lab/references/comparison-rubric.md",
+    "sha256": "cde7e03b69fe669ba1da1d59f6fdd9a6b3c25bc707b23f9ff3ce0170bb367618"
+  },
+  {
+    "path": "code/software-testing/pom.xml",
+    "sha256": "7aafa0a106558451d80bc7e13fe39c66ada23625e8918572507f823fdbb50baa"
+  },
+  {
+    "path": "code/software-testing/src/main/java/com/example/lab3/Program1.java",
+    "sha256": "f3ccf4758a9ad4cc343a48890eb73f19f7d946e51fce33f35e5ad79f09234d93"
+  },
+  {
+    "path": "code/software-testing/src/main/java/com/example/lab3/Program2.java",
+    "sha256": "2e95c51d84a8134a16d5a85087f3020abc35a6bc51fda6d87c035266ff5fd674"
+  },
+  {
+    "path": "lab/3_实验三__2024.docx",
+    "sha256": "cc9b99450fcd9b4cd7effd63a5e73822953527fd4d97671a3908fd018eac695d"
+  }
+]

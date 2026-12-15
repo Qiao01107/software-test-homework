@@ -1,0 +1,134 @@
+[
+  {
+    "file": "2026-12-15T18-26-12_593.dumpstream",
+    "modified": "2026-12-15T18:26:12.7445501+08:00",
+    "sha256": "AE40DC4AEB827FCF279A91C3858D865AC0EBFC0C5A1D8A55E03F9E92247CC598",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "2026-12-15T18-26-51_673.dumpstream",
+    "modified": "2026-12-15T18:26:51.7902793+08:00",
+    "sha256": "292BA72F56CCA37900A829B1762F75E1D2D661C97FAD16617FB846C99F40D4FC",
+    "note": "Observed later-run artifact; not first-run evidence"
+  },
+  {
+    "file": "com.example.lab1.CalculatorTest.txt",
+    "modified": "2026-12-15T18:26:13.3964919+08:00",
+    "sha256": "1C71385EBE99A18CD91BF463FBFB16D9991DAD6C3A2A7DB2EC97217AFC7EF7A2",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "com.example.lab1.CodexCalculatorRequirementTest.txt",
+    "modified": "2026-12-15T18:26:13.4645843+08:00",
+    "sha256": "C1BD99829756B719007127EA598FF395477DBA47FD3C25A341423A62BE73F8E7",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "com.example.lab1.DeepSeekSkillCalculatorTest.txt",
+    "modified": "2026-12-15T18:26:13.4730930+08:00",
+    "sha256": "5CD609F03836D54F9900DC73EBA33CC83566CF4DEC531B4BA88AC2FA94F11D08",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "com.example.lab2.CalculatorTest.txt",
+    "modified": "2026-12-15T18:26:13.4801498+08:00",
+    "sha256": "273A56F70A378F76F21B7530E624588E2524F311FA8DDEA1214C4987C62E0F2D",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "com.example.lab2.CodexLab2CoverageTest.txt",
+    "modified": "2026-12-15T18:26:13.4956650+08:00",
+    "sha256": "8F47D9CC20B5945A3D1D7F331E037E18EB8F1CF488C97BC2849741FFA14F40FD",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "com.example.lab2.DeepSeekSkillLab2CoverageTest.txt",
+    "modified": "2026-12-15T18:26:13.5214660+08:00",
+    "sha256": "40B5CA917177779E1B591E50C9FC7D66827E550CB9224EF2DCCFA98C6E41C2E7",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "com.example.lab3.CodexLab3Program1Test.txt",
+    "modified": "2026-12-15T18:26:13.5254667+08:00",
+    "sha256": "076286932950D7AC6C6658025599DDCE89AF756451B4CB4E99A8BFD6ABC25C02",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "com.example.lab3.CodexLab3Program2Test.txt",
+    "modified": "2026-12-15T18:26:13.5304669+08:00",
+    "sha256": "7F0BA9552AF0351AA32E23F2F00E8ADE2335A67A506C55B3ADEE91B750FF3526",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "com.example.lab3.Program1Test.txt",
+    "modified": "2026-12-15T18:26:52.2351892+08:00",
+    "sha256": "7FC2B639906A7B299CDA0E6B2E0884B68BEAB7F3B32667392AC781502DD512A0",
+    "note": "Observed later-run artifact; not first-run evidence"
+  },
+  {
+    "file": "com.example.lab3.Program2Test.txt",
+    "modified": "2026-12-15T18:26:13.5395069+08:00",
+    "sha256": "3D2ED05DBC480EEF4F2DF17CCB3A34727F355F2327591B49D3E7142943A08147",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "TEST-com.example.lab1.CalculatorTest.xml",
+    "modified": "2026-12-15T18:26:13.4075177+08:00",
+    "sha256": "D26CA31D2A6E30E282356930EEF2A50543EAFA7552D8BE94D011EF2B2128759D",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "TEST-com.example.lab1.CodexCalculatorRequirementTest.xml",
+    "modified": "2026-12-15T18:26:13.4700878+08:00",
+    "sha256": "2F9F6150C00F5B106DC4F7277ADFF1A3532208457F82A553CAB7899B7182447F",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "TEST-com.example.lab1.DeepSeekSkillCalculatorTest.xml",
+    "modified": "2026-12-15T18:26:13.4776480+08:00",
+    "sha256": "6E4278EA33BD27709BFBFC315D5107F67AD199CFDB7AFFE50CA639CACD75AC0F",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "TEST-com.example.lab2.CalculatorTest.xml",
+    "modified": "2026-12-15T18:26:13.4841546+08:00",
+    "sha256": "7250E34852C135E70F009EC6D3818057DBEC6A45C06E160FE5997CC8B8967D64",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "TEST-com.example.lab2.CodexLab2CoverageTest.xml",
+    "modified": "2026-12-15T18:26:13.5193786+08:00",
+    "sha256": "781542553781F26635647397DF197E6E09CDDC31094872373D1AC252E4694119",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "TEST-com.example.lab2.DeepSeekSkillLab2CoverageTest.xml",
+    "modified": "2026-12-15T18:26:13.5244657+08:00",
+    "sha256": "B268F0D401ACA1A85AA3145A7782BB7FE8AC9883E4B676A0EE2EF8AF2A9C93BB",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "TEST-com.example.lab3.CodexLab3Program1Test.xml",
+    "modified": "2026-12-15T18:26:13.5294658+08:00",
+    "sha256": "75CB63C4D00280B4BDFB3FF1D304ABD923FFB82AC85BFAC510788C66C1A13FAE",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "TEST-com.example.lab3.CodexLab3Program2Test.xml",
+    "modified": "2026-12-15T18:26:13.5335075+08:00",
+    "sha256": "49A1BE5AFDC93C454143D89022F6685A0BFB704A4242BB2803BE271E8FBAAD5B",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  },
+  {
+    "file": "TEST-com.example.lab3.Program1Test.xml",
+    "modified": "2026-12-15T18:26:52.2433814+08:00",
+    "sha256": "CAC3CDC8465699BC8766DBFFEF6E81EEF137CC74998E1F53BB97C64B389B161E",
+    "note": "Observed later-run artifact; not first-run evidence"
+  },
+  {
+    "file": "TEST-com.example.lab3.Program2Test.xml",
+    "modified": "2026-12-15T18:26:13.5420117+08:00",
+    "sha256": "D8A25C3065A4CB344F10140889799345F0C994F6440418284A8A89341C9B7CBA",
+    "note": "Archived report; first-run XML timestamps verified in test_report.md"
+  }
+]

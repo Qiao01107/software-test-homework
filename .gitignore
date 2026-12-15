@@ -1,0 +1,12 @@
+# Maven
+target/
+surefire-reports/
+
+# 日志
+*.log
+
+# VSCode
+.vscode/
+
+# 临时文件
+*.tmp

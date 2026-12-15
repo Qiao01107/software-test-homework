@@ -1,0 +1,25 @@
+实验三 报告内容
+实验题目：单元测试用例设计（2）                                                             
+实验目的：使用JUnit完成被测程序1的MC/DC覆盖测试
+对程序2进行基本路径测试                                                                     
+实验器材：计算机、Eclipse                                                                               
+被测试代码和其程序流程图：
+程序1：
+程序2：
+public int T(int num, int k, boolean flag){
+ 1  int p = 10;
+ 2  while (k >0){
+ 3     if (flag == true){
+ 4         p = num - 10;
+ 5         break; }
+ 6     else{
+ 7       if(num%3 == 0){
+ 8            p = p * 2; }
+ 9       else {
+10             p = p +5;} } 
+11     k --;}
+12    return p;}
+画出相应的控制流图。
+计算环形复杂度。
+(3)找出程序的独立路径集合。
+设计测试用例

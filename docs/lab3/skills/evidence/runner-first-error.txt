@@ -1,0 +1,12 @@
+Run: 20261215T182548+0800
+Outer command: python -X utf8 docs/lab3/skills/run_tests.py
+Outer exit code: 1; nested Maven exit code: 0
+Observed exception after logs/XML/source hashes were archived:
+Traceback (most recent call last):
+  File "D:\School\3\up\软测\docs\lab3\skills\run_tests.py", line 31, in <module>
+    print((r / "maven-test.log").read_text(encoding="utf8"))
+UnicodeDecodeError: 'utf-8' codec can't decode byte 0xc8 in position 430: invalid continuation byte
+
+This is an excerpt of the observed traceback, not a Maven log.
+Correction: preserve subprocess stdout bytes, use UTF-8/GB18030 fallback only for display.
+No changes to tests, expected values, or business source. Second outer exit code: 0.

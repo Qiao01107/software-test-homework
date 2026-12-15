@@ -1,0 +1,82 @@
+[
+  {
+    "suite": "com.example.lab1.CalculatorTest",
+    "tests": 5,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 4
+  },
+  {
+    "suite": "com.example.lab1.CodexCalculatorRequirementTest",
+    "tests": 12,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 11
+  },
+  {
+    "suite": "com.example.lab1.DeepSeekSkillCalculatorTest",
+    "tests": 9,
+    "failures": 1,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 8
+  },
+  {
+    "suite": "com.example.lab2.CalculatorTest",
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 3
+  },
+  {
+    "suite": "com.example.lab2.CodexLab2CoverageTest",
+    "tests": 3,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 3
+  },
+  {
+    "suite": "com.example.lab2.DeepSeekSkillLab2CoverageTest",
+    "tests": 4,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 4
+  },
+  {
+    "suite": "com.example.lab3.CodexLab3Program1Test",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 6
+  },
+  {
+    "suite": "com.example.lab3.CodexLab3Program2Test",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 6
+  },
+  {
+    "suite": "com.example.lab3.Program1Test",
+    "tests": 5,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 5
+  },
+  {
+    "suite": "com.example.lab3.Program2Test",
+    "tests": 6,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "passed": 6
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "run_id": "20261215T182622+0800",
+  "started": "2026-12-15T18:26:22.933100+08:00",
+  "finished": "2026-12-15T18:26:25.851197+08:00",
+  "cwd": "D:\\School\\3\\up\\软测\\docs\\lab3\\skills",
+  "command": [
+    "D:\\CodeTools\\Apache\\apache-maven-3.9.16\\bin\\mvn.CMD",
+    "-B",
+    "-ntp",
+    "-Dstyle.color=never",
+    "-Dtest=Program1Test,Program2Test",
+    "test"
+  ],
+  "exit_code": 0
+}

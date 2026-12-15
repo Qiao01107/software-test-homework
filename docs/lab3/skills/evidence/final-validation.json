@@ -1,0 +1,20 @@
+{
+  "required_files": [
+    "skill_usage.md",
+    "analysis.md",
+    "test_cases.md",
+    "Program1Test.java",
+    "Program2Test.java",
+    "maven-test.log",
+    "test_report.md",
+    "README.md"
+  ],
+  "all_required_files_present": true,
+  "unchanged_business_sources_pom_and_skills": true,
+  "assignment_docx_changed_but_used_text_unchanged": true,
+  "run_count": 2,
+  "tests_per_run": 11,
+  "archived_tests_match_current": true,
+  "root_log_matches_latest_raw_log": true,
+  "business_sources_unchanged": true
+}

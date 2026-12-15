@@ -1,0 +1,21 @@
+{
+  "mode": "execute",
+  "load_method": "Get-Content -Raw on the three requested paths, before baseline/design",
+  "observed_tool_output_chunk": "8b362b",
+  "snapshot_directory": "evidence/skill-loaded",
+  "loaded_files": [
+    {
+      "path": "skills/software-testing-lab/SKILL.md",
+      "sha256": "78a6e93e0b564a6f39aa745324595b5ce227ab1ebed160aff0c769d0890b3222"
+    },
+    {
+      "path": "skills/software-testing-lab/references/report-template.md",
+      "sha256": "ac741af972aa1bab0753a47f6dbbcccb78ecc2fdb0e4b0cf8eb0776619e1be49"
+    },
+    {
+      "path": "skills/software-testing-lab/references/comparison-rubric.md",
+      "sha256": "cde7e03b69fe669ba1da1d59f6fdd9a6b3c25bc707b23f9ff3ce0170bb367618"
+    }
+  ],
+  "snapshot_recorded_at": "2026-12-15T18:29:51.686738+08:00"
+}

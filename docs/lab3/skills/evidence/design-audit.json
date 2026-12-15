@@ -1,0 +1,293 @@
+{
+  "method": "Static proof linked to actual JUnit inputs/results; not instrumented condition/path coverage",
+  "truth": {
+    "M1": {
+      "A": true,
+      "B": true,
+      "C": false,
+      "D": true,
+      "D1": true,
+      "D2": true
+    },
+    "M2": {
+      "A": false,
+      "B": true,
+      "C": false,
+      "D": true,
+      "D1": false,
+      "D2": true
+    },
+    "M3": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": true,
+      "D1": false,
+      "D2": true
+    },
+    "M4": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": false,
+      "D1": false,
+      "D2": false
+    },
+    "M5": {
+      "A": true,
+      "B": false,
+      "C": true,
+      "D": false,
+      "D1": false,
+      "D2": true
+    }
+  },
+  "evaluated": {
+    "M1": {
+      "A": true,
+      "B": true,
+      "C": false,
+      "D": true
+    },
+    "M2": {
+      "A": false,
+      "B": "SKIP",
+      "C": false,
+      "D": true
+    },
+    "M3": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": true
+    },
+    "M4": {
+      "A": true,
+      "B": false,
+      "C": false,
+      "D": false
+    },
+    "M5": {
+      "A": true,
+      "B": false,
+      "C": true,
+      "D": "SKIP"
+    }
+  },
+  "mcdc_pairs": {
+    "A": {
+      "pair": [
+        "M1",
+        "M2"
+      ],
+      "other_condition": "B",
+      "other_value": true,
+      "decision": "D1",
+      "outcomes": [
+        true,
+        false
+      ]
+    },
+    "B": {
+      "pair": [
+        "M1",
+        "M3"
+      ],
+      "other_condition": "A",
+      "other_value": true,
+      "decision": "D1",
+      "outcomes": [
+        true,
+        false
+      ]
+    },
+    "C": {
+      "pair": [
+        "M4",
+        "M5"
+      ],
+      "other_condition": "D",
+      "other_value": false,
+      "decision": "D2",
+      "outcomes": [
+        false,
+        true
+      ]
+    },
+    "D": {
+      "pair": [
+        "M1",
+        "M4"
+      ],
+      "other_condition": "C",
+      "other_value": false,
+      "decision": "D2",
+      "outcomes": [
+        true,
+        false
+      ]
+    }
+  },
+  "mcdc_obligations_satisfied": 4,
+  "mcdc_obligations_total": 4,
+  "cfg_nodes": 10,
+  "cfg_edges": 12,
+  "cyclomatic_complexity": 4,
+  "edge_order": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      3
+    ],
+    [
+      2,
+      10
+    ],
+    [
+      3,
+      4
+    ],
+    [
+      4,
+      5
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      6,
+      7
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      7,
+      9
+    ],
+    [
+      8,
+      9
+    ],
+    [
+      9,
+      2
+    ]
+  ],
+  "basis_edge_count_vectors": [
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ]
+  ],
+  "basis_rank": 4,
+  "runs": [
+    {
+      "run_id": "20261215T182548+0800",
+      "maven_exit_code": 0,
+      "discovered": 11,
+      "executed": 11,
+      "passed": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "actual": {
+        "M2": 2,
+        "M4": 1,
+        "M1": 12,
+        "M5": 6,
+        "M3": 3,
+        "P1": 10,
+        "P4": 15,
+        "P5": 40,
+        "P2": 3,
+        "P3": 20,
+        "P6": 20
+      }
+    },
+    {
+      "run_id": "20261215T182622+0800",
+      "maven_exit_code": 0,
+      "discovered": 11,
+      "executed": 11,
+      "passed": 11,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "actual": {
+        "M2": 2,
+        "M4": 1,
+        "M1": 12,
+        "M5": 6,
+        "M3": 3,
+        "P1": 10,
+        "P4": 15,
+        "P5": 40,
+        "P2": 3,
+        "P3": 20,
+        "P6": 20
+      }
+    }
+  ]
+}
