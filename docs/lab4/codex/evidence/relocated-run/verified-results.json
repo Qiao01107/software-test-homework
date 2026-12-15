@@ -1,0 +1,42 @@
+[
+  {
+    "class": "com.example.lab4.CodexLab4CalculatorTest",
+    "method": "testdivide",
+    "result": "Error"
+  },
+  {
+    "class": "com.example.lab4.CodexLab4CalculatorTest",
+    "method": "testadd",
+    "result": "Failure"
+  },
+  {
+    "class": "com.example.lab4.CodexLab4StudentTest",
+    "method": "testAgeSeventeen",
+    "result": "Passed"
+  },
+  {
+    "class": "com.example.lab4.CodexLab4StudentTest",
+    "method": "testAgeSixtyFive",
+    "result": "Passed"
+  },
+  {
+    "class": "com.example.lab4.CodexLab4StudentTest",
+    "method": "testZeroAge",
+    "result": "Passed"
+  },
+  {
+    "class": "com.example.lab4.CodexLab4StudentTest",
+    "method": "testNegativeAge",
+    "result": "Passed"
+  },
+  {
+    "class": "com.example.lab4.CodexLab4StudentTest",
+    "method": "testAgeOne",
+    "result": "Passed"
+  },
+  {
+    "class": "com.example.lab4.CodexLab4StudentTest",
+    "method": "testAgeEighteen",
+    "result": "Passed"
+  }
+]

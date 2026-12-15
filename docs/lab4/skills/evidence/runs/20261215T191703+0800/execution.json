@@ -1,0 +1,9 @@
+{
+  "run_id": "20261215T191703+0800",
+  "started": "2026-12-15T19:17:03.0453457+08:00",
+  "finished": "2026-12-15T19:17:06.0887687+08:00",
+  "working_directory": "D:\\School\\3\\up\\软测\\docs\\lab4\\skills",
+  "command": "mvn clean test",
+  "exit_code": 1,
+  "evidence_directory": "evidence\\runs\\20261215T191703+0800"
+}

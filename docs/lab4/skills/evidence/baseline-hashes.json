@@ -1,0 +1,22 @@
+[
+  {
+    "Path": "D:\\School\\3\\up\\软测\\docs\\lab4\\skills\\pom.xml",
+    "Hash": "8B3B9BD22FB7207DB1C0E580926FC408295894CDAFFF11FDB3D6D6F2C4DA9D5F"
+  },
+  {
+    "Path": "D:\\School\\3\\up\\软测\\docs\\lab4\\skills\\src\\main\\java\\study\\myconnect\\cn\\Calculator.java",
+    "Hash": "3048BEB08334EA34CC44390E332853917B2DFE679A9C9FAC83860060201BAEBA"
+  },
+  {
+    "Path": "D:\\School\\3\\up\\软测\\docs\\lab4\\skills\\src\\main\\java\\study\\myconnect\\cn\\Student.java",
+    "Hash": "963F318E4A4EBCFE9C0A896F4758891BC7AE25251B1AD5C535935EC7688644E9"
+  },
+  {
+    "Path": "D:\\School\\3\\up\\软测\\docs\\lab4\\skills\\src\\test\\java\\study\\myconnect\\cn\\CalculatorTest.java",
+    "Hash": "40E5BF91D4587CAAD24E89B4695AF7F09A25E6735D7D6ADD0E3C53B4A83C6AC6"
+  },
+  {
+    "Path": "D:\\School\\3\\up\\软测\\docs\\lab4\\skills\\src\\test\\java\\study\\myconnect\\cn\\StudentTest.java",
+    "Hash": "D8E34D750893B0E366112C85A80A6ED61FBFDD6FF2B90A692261530AEC6C2A1C"
+  }
+]

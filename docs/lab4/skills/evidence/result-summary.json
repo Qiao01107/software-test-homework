@@ -1,0 +1,74 @@
+{
+  "verified_at": "2026-12-15T19:32:55.3361184+08:00",
+  "run_id": "20261215T192815+0800",
+  "source_and_test_baseline_unchanged": true,
+  "existing_business_source_unchanged": true,
+  "delivery_copies_identical": true,
+  "tests": 8.0,
+  "passed": 6.0,
+  "failures": 1.0,
+  "errors": 1.0,
+  "skipped": 0.0,
+  "suites": [
+    {
+      "name": "study.myconnect.cn.skillslab4CalculatorTest",
+      "tests": 2,
+      "passed": 0,
+      "failures": 1,
+      "errors": 1,
+      "skipped": 0,
+      "seconds": "0.043"
+    },
+    {
+      "name": "study.myconnect.cn.skillslab4StudentTest",
+      "tests": 6,
+      "passed": 6,
+      "failures": 0,
+      "errors": 0,
+      "skipped": 0,
+      "seconds": "0.001"
+    }
+  ],
+  "cases": [
+    {
+      "class": "study.myconnect.cn.skillslab4CalculatorTest",
+      "name": "testdivide",
+      "result": "Error"
+    },
+    {
+      "class": "study.myconnect.cn.skillslab4CalculatorTest",
+      "name": "testadd",
+      "result": "Failure"
+    },
+    {
+      "class": "study.myconnect.cn.skillslab4StudentTest",
+      "name": "negativeAgeThrows",
+      "result": "Passed"
+    },
+    {
+      "class": "study.myconnect.cn.skillslab4StudentTest",
+      "name": "ageOneCannotVote",
+      "result": "Passed"
+    },
+    {
+      "class": "study.myconnect.cn.skillslab4StudentTest",
+      "name": "zeroAgeThrows",
+      "result": "Passed"
+    },
+    {
+      "class": "study.myconnect.cn.skillslab4StudentTest",
+      "name": "ageSeventeenCannotVote",
+      "result": "Passed"
+    },
+    {
+      "class": "study.myconnect.cn.skillslab4StudentTest",
+      "name": "ageSixtyFiveCanVote",
+      "result": "Passed"
+    },
+    {
+      "class": "study.myconnect.cn.skillslab4StudentTest",
+      "name": "ageEighteenCanVote",
+      "result": "Passed"
+    }
+  ]
+}

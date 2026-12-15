@@ -1,0 +1,22 @@
+[
+  {
+    "Path": "D:\\School\\3\\up\\软测\\code\\software-testing\\docs\\lab4\\skills\\pom.xml",
+    "Hash": "1647F45361418E45A592CBAB6D7420C9B2412C7053EE8A1978BA3C363DD2F04F"
+  },
+  {
+    "Path": "D:\\School\\3\\up\\软测\\code\\software-testing\\src\\main\\java\\com\\example\\lab4\\Calculator.java",
+    "Hash": "1E9A785C84AB2DB4025B133A3E23C9DECEB4D4ED4B8BBD7E76357608CAE94759"
+  },
+  {
+    "Path": "D:\\School\\3\\up\\软测\\code\\software-testing\\src\\main\\java\\com\\example\\lab4\\Student.java",
+    "Hash": "2FBB0BEA7CC6390BAA8BE5C1EDC06AEA9B1793D5FDD97293361BBF1A5B6AE7D8"
+  },
+  {
+    "Path": "D:\\School\\3\\up\\软测\\code\\software-testing\\src\\test\\java\\com\\example\\lab4\\skillslab4CalculatorTest.java",
+    "Hash": "3273B740A2B647BAA65EDDCAD880943AA56643F5FD887B21EE3EE93EE1099F38"
+  },
+  {
+    "Path": "D:\\School\\3\\up\\软测\\code\\software-testing\\src\\test\\java\\com\\example\\lab4\\skillslab4StudentTest.java",
+    "Hash": "866F58FE13B32D221BB9E7D0C1B3D9E170C466462D1E5C1928FA5446975E13B6"
+  }
+]

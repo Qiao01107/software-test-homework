@@ -1,0 +1,58 @@
+[
+  {
+    "class": "study.myconnect.cn.CalculatorTest",
+    "method": "testdivide",
+    "result": "Error",
+    "type": "java.lang.ArithmeticException",
+    "message": "/ by zero"
+  },
+  {
+    "class": "study.myconnect.cn.CalculatorTest",
+    "method": "testadd",
+    "result": "Failure",
+    "type": "java.lang.AssertionError",
+    "message": "expected:<5> but was:<6>"
+  },
+  {
+    "class": "study.myconnect.cn.StudentTest",
+    "method": "testAgeSeventeen",
+    "result": "Passed",
+    "type": null,
+    "message": null
+  },
+  {
+    "class": "study.myconnect.cn.StudentTest",
+    "method": "testAgeSixtyFive",
+    "result": "Passed",
+    "type": null,
+    "message": null
+  },
+  {
+    "class": "study.myconnect.cn.StudentTest",
+    "method": "testZeroAge",
+    "result": "Passed",
+    "type": null,
+    "message": null
+  },
+  {
+    "class": "study.myconnect.cn.StudentTest",
+    "method": "testNegativeAge",
+    "result": "Passed",
+    "type": null,
+    "message": null
+  },
+  {
+    "class": "study.myconnect.cn.StudentTest",
+    "method": "testAgeOne",
+    "result": "Passed",
+    "type": null,
+    "message": null
+  },
+  {
+    "class": "study.myconnect.cn.StudentTest",
+    "method": "testAgeEighteen",
+    "result": "Passed",
+    "type": null,
+    "message": null
+  }
+]

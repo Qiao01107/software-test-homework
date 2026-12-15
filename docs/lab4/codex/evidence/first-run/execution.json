@@ -1,0 +1,20 @@
+{
+  "command": [
+    "mvn.cmd",
+    "clean",
+    "test",
+    "-Dtest=study.myconnect.cn.CalculatorTest,study.myconnect.cn.StudentTest"
+  ],
+  "cwd": "D:\\School\\3\\up\\软测\\code\\software-testing",
+  "start": "2026-12-15T19:15:22.726739+08:00",
+  "source_sha256_before": {
+    "Calculator.java": "1e9a785c84ab2db4025b133a3e23c9deceb4d4ed4b8bbd7e76357608cae94759",
+    "Student.java": "2fbb0bea7cc6390baa8be5c1edc06aea9b1793d5fdd97293361bbf1a5b6ae7d8"
+  },
+  "exit_code": 1,
+  "end": "2026-12-15T19:15:25.964789+08:00",
+  "source_sha256_after": {
+    "Calculator.java": "1e9a785c84ab2db4025b133a3e23c9deceb4d4ed4b8bbd7e76357608cae94759",
+    "Student.java": "2fbb0bea7cc6390baa8be5c1edc06aea9b1793d5fdd97293361bbf1a5b6ae7d8"
+  }
+}
